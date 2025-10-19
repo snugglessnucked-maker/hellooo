@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surprise 💌</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #001f3f, #004080);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  overflow-y: auto; /* ✅ allow scrolling */
+  position: relative;
+  min-height: 100vh; /* ✅ allow page to grow */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* ✅ top-align for long text */
+  align-items: center;
+  padding: 80px 0; /* ✅ space around the message */
+
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      z-index: 3;
+      text-shadow: 0 0 8px rgba(255,255,255,0.3);
+    }
+
+    /* 💌 Love Letter */
+    .love-letter {
+      max-width: 500px;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 30px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(255, 255, 255, 0.15);
+      text-align: left;
+      font-family: 'Dancing Script', cursive;
+      font-size: 22px;
+      line-height: 1.8;
+      color: #f0f8ff;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      margin: 0 20px;
+      z-index: 3;
+    }
+
+    /* ✨ Fireflies Effect */
+    .firefly {
+      position: fixed;
+      background: radial-gradient(circle, rgba(173,216,230,1) 0%, rgba(0,191,255,0) 80%);
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      opacity: 0.8;
+      pointer-events: none;
+      animation: move 10s infinite ease-in-out;
+      z-index: 1;
+    }
+
+    @keyframes move {
+      0% { transform: translate(0, 0) scale(1); opacity: 0.5; }
+      25% { transform: translate(30px, -40px) scale(1.3); opacity: 1; }
+      50% { transform: translate(-40px, 30px) scale(0.8); opacity: 0.7; }
+      75% { transform: translate(20px, -20px) scale(1.2); opacity: 1; }
+      100% { transform: translate(0, 0) scale(1); opacity: 0.5; }
+    }
+
+    /* 🔘 Buttons */
+    .buttons {
+      display: flex;
+      gap: 14px;
+      margin-top: 28px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      z-index: 3;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform .25s ease, background .25s ease;
+      cursor: pointer;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      z-index: 3;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      background: rgba(255,255,255,0.35);
+      color: #0a2342;
+    }
+
+    .btn.secondary {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 10px 18px;
+      font-weight: 500;
+    }
+
+    /* 📱 Responsive */
+    @media (max-width: 768px) {
+      h1 { font-size: 24px; }
+      .love-letter {
+        font-size: 18px;
+        padding: 20px 25px;
+        max-width: 90%;
+      }
+      .btn { padding: 10px 16px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Fireflies -->
+  <div class="firefly" style="top: 10%; left: 20%; animation-delay: 0s;"></div>
+  <div class="firefly" style="top: 40%; left: 80%; animation-delay: 2s;"></div>
+  <div class="firefly" style="top: 70%; left: 50%; animation-delay: 4s;"></div>
+  <div class="firefly" style="top: 30%; left: 10%; animation-delay: 1s;"></div>
+  <div class="firefly" style="top: 85%; left: 70%; animation-delay: 3s;"></div>
+  <div class="firefly" style="top: 60%; left: 30%; animation-delay: 5s;"></div>
+ <p class="prompt">Play <strong>Rearrange My World</strong> before reading the message 😉</p>
+ <!-- 🎧 Spotify Embed -->
+  <div class="spotify">
+    <iframe 
+      style="border-radius:12px"
+      src="https://open.spotify.com/embed/album/5ktP3Kld7AkIWr6yXUaTbn?utm_source=generator"
+      width="100%" height="152" frameBorder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </div>
+
+
+  <h1>Just 4 U</h1>
+
+  <div class="love-letter">
+    <p>
+      My dearest, Maryjoy, <br><br>
+      You probably didn't expect this when you opened the site, no? :p Well... surprise! I finally got brave enough to tell you what I truly felt for you, since the very beginning. At first, honestly, it was just because of your looks, and as time went by and the more we talked, I realized you were more than just looks. You were kind, smart—not just in academics, but in how you handle conversations, how you see life, and how you treat people. Every time we talk, I feel like I'm learning something new. You make things feel lighter. You always see the good in everything. You always encourage me to think positively, which I did, and now here I am, I'm doing well. You motivated me in different ways, and you really inspired me to become a better version of myself. And that made me like you more. 
+
+For a long time, I was planning to confess to you personally. Still, I never got the chance to do it because we barely see each other, so here I am confessing using what I learned from Empowerment Technology HAHAHA. And also, I was hesitant to say what I truly felt because you constantly mentioned you don't want a relationship. I know you might have already gotten the hint that I like you because I constantly ask if we could go home together so that I could get to know you more, and eventually I stopped doing that because I realized I was taking so much of your time. And, do you remember the time when I asked you so many questions? I took notes of all of your answers to remember your tiniest details, weirdo naba ko ani? HAHAHAH
+
+There was even a time I tried to distance myself because I thought you were already with someone else. I tried to move on, but I just couldn’t. And now, here I am still taking the risk. Because no matter how much I tried to stop it, I still really like you, and I'm still looking forward to getting to know you better...If you'll take a chance with me.
+<br><br>
+      Always,<br>
+      Snugglessss
+    </p>
+  </div>
+
+  <div class="buttons">
+    <a href="page2.html" class="btn">← Previous</a>
+    <a href="index.html" class="btn secondary">🏠 Back to Home</a>
+  </div>
+
+</body>
+</html>

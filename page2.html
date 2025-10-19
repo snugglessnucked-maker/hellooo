@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>💙 A Little Surprise — Page 2</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom right, #001F3F, #89CFF0);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .firefly::before, .firefly::after {
+    content: "";
+    position: fixed;
+    top: -10%;
+    width: 10px;
+    height: 10px;
+    background: radial-gradient(circle, rgba(173,216,230,1) 0%, rgba(0,0,0,0) 70%);
+    border-radius: 50%;
+    animation: float 10s linear infinite;
+    opacity: 0.8;
+    pointer-events: none;
+  }
+  .firefly::after {
+    left: 70%;
+    animation-delay: 5s;
+    opacity: 0.6;
+  }
+  @keyframes float {
+    0% { transform: translateY(-10vh) scale(1); opacity: 1; }
+    50% { transform: translateY(50vh) scale(1.2); opacity: 0.9; }
+    100% { transform: translateY(110vh) scale(1); opacity: 0; }
+  }
+
+  h1 { font-size: 26px; margin-bottom: 20px; }
+
+  /* 💌 Letter Box */
+  .letter {
+    background: white;
+    color: #001F3F;
+    width: 280px;
+    height: 160px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255,255,255,0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    position: relative;
+  }
+
+  .letter:hover {
+    transform: scale(1.05);
+  }
+
+  .message {
+    display: none;
+    color: #001F3F;
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    border-radius: 20px;
+  }
+
+  .letter.open {
+    width: 340px;
+    height: auto;
+    padding: 20px;
+    background: white;
+    cursor: default;
+  }
+
+  .letter.open .prompt {
+    display: none;
+  }
+
+  .letter.open .message {
+    display: block;
+  }
+
+  .button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 32px;
+    background: white;
+    color: #001F3F;
+    font-weight: bold;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+
+  .button:hover {
+    transform: scale(1.1);
+    background: #89CFF0;
+    color: #001F3F;
+/* 📱 Responsive font sizes for mobile screens */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .message {
+    font-size: 14px;
+  }
+
+  .button {
+    font-size: 16px;
+    padding: 10px 24px;
+  }
+
+  .letter {
+    width: 240px;
+    height: 140px;
+  }
+
+  .letter.open {
+    width: 300px;
+  }
+}
+
+  }
+</style>
+</head>
+<body>
+  <div class="firefly"></div>
+
+ <!-- 🎧 Spotify Embed -->
+  <div class="spotify">
+    <iframe 
+      style="border-radius:12px"
+      src="https://open.spotify.com/embed/album/5ktP3Kld7AkIWr6yXUaTbn?utm_source=generator"
+      width="100%" height="152" frameBorder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </div>
+
+
+
+  <h1>Smile before you open :p</h1>
+
+  <div class="letter" onclick="this.classList.add('open')">
+    <div class="prompt">jk just press this</div>
+    <div class="message">
+      <p>You might be asking yourself why I made this just for you...<br>
+      Keep going, the next page holds the answer :p</p>
+    </div>
+  </div>
+
+  <a href="page3.html" class="button">click for the next page</a>
+<a href="music.html" target="_blank" class="music-btn">
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+/* 🌌 GLOBAL STYLES */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #001f3f, #89c4f4);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ✨ FIREFLY EFFECTS */
+.firefly::before, .firefly::after {
+  content: "";
+  position: fixed;
+  top: -10%;
+  width: 10px;
+  height: 10px;
+  background: radial-gradient(circle, rgba(0, 200, 255, 1), rgba(0, 200, 255, 0));
+  border-radius: 50%;
+  animation: floatFirefly 8s ease-in-out infinite;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.firefly::after {
+  left: 70%;
+  animation-delay: 4s;
+  opacity: 0.6;
+}
+
+@keyframes floatFirefly {
+  0% { transform: translateY(0) translateX(0); opacity: 1; }
+  50% { transform: translateY(60vh) translateX(40vw); opacity: 0.8; }
+  100% { transform: translateY(120vh) translateX(-40vw); opacity: 0; }
+}
+
+/* 🌠 HEADER */
+header {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: linear-gradient(to right, #001f3f, #89c4f4);
+  border-bottom: 3px solid #004080;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 64px;
+  z-index: 3;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease, text-shadow 0.4s ease;
+}
+
+header:hover h1 {
+  transform: scale(1.05);
+  text-shadow: 3px 3px 15px rgba(0,0,0,0.5);
+}
+
+/* 🌸 FLOATING PARTICLES */
+.particle {
+  position: absolute;
+  width: 8px; height: 8px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  animation: floatParticle 10s infinite ease-in-out;
+}
+
+@keyframes floatParticle {
+  0% { transform: translateY(0) scale(1); opacity: 0.6; }
+  50% { transform: translateY(-30px) scale(1.2); opacity: 0.9; }
+  100% { transform: translateY(0) scale(1); opacity: 0.6; }
+}
+
+/* 🌙 MAIN CONTAINER */
+main {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  animation: fadeUp 1s ease-in-out;
+  position: relative;
+  z-index: 2;
+}
+
+/* 💌 LETTER BOX (page 3) */
+.letter-box {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  padding: 40px;
+  width: 90%;
+  max-width: 700px;
+  color: white;
+  font-family: 'Dancing Script', cursive;
+  font-size: 26px;
+  text-align: left;
+  margin: 60px auto;
+  line-height: 1.8;
+  position: relative;
+  backdrop-filter: blur(8px);
+}
+
+/* 💌 Interactive opening animation */
+.letter-box.collapsed {
+  max-height: 100px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.6s ease;
+}
+
+.letter-box.open {
+  max-height: 800px;
+  transition: all 0.6s ease;
+}
+
+/* 🔘 Back to Home Button */
+a.back-btn {
+  display: inline-block;
+  margin: 40px 0 80px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #001f3f;
+  background: white;
+  padding: 14px 28px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+a.back-btn:hover {
+  background: #004080;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* 🎧 Music Button */
+.music-btn {
+  display: inline-block;
+  background: linear-gradient(to right, #001f3f, #89c4f4);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.music-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #004080, #5dade2);
+}
+
+/* ✨ Floating Animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 RESPONSIVE FONT SIZE FOR MOBILE */
+@media (max-width: 768px) {
+  h1 { font-size: 36px; }
+  .letter-box { font-size: 20px; padding: 25px; }
+}
